@@ -1,0 +1,4 @@
+# studentId|name|department|phone|email|passwordHash
+2026001|Rahim Uddin|CSE|01711000001|rahim@example.com|78348aa88765986ffaa45781739d25942ca6dd735f699cb35a01862ca89e9d5b
+2026002|Nusrat Jahan|SWE|01811000002|nusrat@example.com|1d7747aa804444a49b1a6c8d767eaa56f8fbca927e52c3ddda214aa20ac1168c
+252-15-138|MD Mostak Ahmmed Ratul|CSE|01317794865|ratul101ahmed@gmail.com|0cb42b1db1cceb5d17ced6474412044deea552376b051017dc69270deb3d7aaa
