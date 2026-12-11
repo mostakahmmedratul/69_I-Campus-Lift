@@ -244,10 +244,37 @@ flowchart LR
 
 ```text
 69_I-Campus-Lift/
-├── 📂 data/              # Application data files
-├── 📂 src/               # Java source code (Swing application)
-├── 📄 CampusLift 2.iml   # IntelliJ IDEA module file
-└── 📄 README.md          # Project documentation
+├── 📂 data/                    # Text-file storage
+│   ├── history.txt
+│   ├── requests.txt
+│   ├── rides.txt
+│   └── users.txt
+├── 📂 src/
+│   ├── 📂 model/               # Data classes
+│   │   ├── Ride.java
+│   │   ├── RideRequest.java
+│   │   └── User.java
+│   ├── 📂 service/             # Application logic
+│   │   └── RideService.java
+│   ├── 📂 storage/             # File read/write
+│   │   └── FileManager.java
+│   ├── 📂 ui/                  # Swing screens
+│   │   ├── MainFrame.java
+│   │   ├── LoginPanel.java
+│   │   ├── RegisterPanel.java
+│   │   ├── DashboardPanel.java
+│   │   ├── ProfilePanel.java
+│   │   ├── OfferRidePanel.java
+│   │   ├── FindRidesPanel.java
+│   │   ├── MyRidesPanel.java
+│   │   ├── HistoryPanel.java
+│   │   └── UIHelper.java
+│   ├── 📂 utils/               # Helpers
+│   │   ├── PasswordUtil.java
+│   │   └── Validation.java
+│   └── Main.java               # Entry point
+├── 📄 CampusLift 2.iml         # IntelliJ IDEA module file
+└── 📄 README.md
 ```
 
 | Path | Description |
